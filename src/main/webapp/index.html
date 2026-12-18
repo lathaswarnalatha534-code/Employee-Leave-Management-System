@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Employee Leave Management System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><h1>Employee Leave Management System</h1><a href="dashboard">Dashboard</a></header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Simple • Fast • Organized</p>
+      <h2>Manage employee leave requests in one place</h2>
+      <p>Register employees, submit leave applications, and review requests from the dashboard.</p>
+      <a class="primary-link" href="dashboard">Open Dashboard</a>
+    </section>
+    <section class="panel">
+      <h2>Add Employee</h2>
+      <form action="employees" method="post" class="form-grid">
+        <label>Employee name<input name="name" required maxlength="80" placeholder="Enter full name"></label>
+        <label>Email<input type="email" name="email" required maxlength="120" placeholder="name@example.com"></label>
+        <label class="wide">Department<input name="department" required maxlength="60" placeholder="e.g. IT"></label>
+        <button class="wide" type="submit">Add Employee</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
